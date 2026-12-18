@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenleaf Mechatronic | Global turnkey solution and virtual factory partner</title>
+<meta name="description" content="Tool design to delivery under one local Purchase Order: precision tooling, 2K/IML molding, surface finishing and line-ready sub-assemblies, led by 23+ years of localization experience.">
+<meta name="theme-color" content="#0d3b2d">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Greenleaf Mechatronic">
+<meta property="og:title" content="Greenleaf Mechatronic: Your global turnkey solution and virtual factory partner">
+<meta property="og:description" content="Tool design through delivery under one local Purchase Order. Precision tooling, 2K/IML molding, surface finishing and line-ready sub-assemblies.">
+<meta property="og:url" content="https://app-2910c4.netlify.app/">
+<meta property="og:image" content="https://app-2910c4.netlify.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Greenleaf Mechatronic: Your global turnkey solution and virtual factory partner">
+<meta name="twitter:description" content="Tool design through delivery under one local Purchase Order.">
+<meta name="twitter:image" content="https://app-2910c4.netlify.app/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d3b2d'/%3E%3Cpath d='M8 24C8 14 14 8 24 8c0 9-6 16-16 16z' fill='%23f2c230'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --spruce:#0d3b2d;
+  --spruce-2:#12503c;
+  --green:#17724b;
+  --mint:#e7f1ea;
+  --paper:#f5f7f4;
+  --white:#ffffff;
+  --ink:#13221b;
+  --ink-2:#2b4036;
+  --muted:#546a5f;
+  --line:#d5e0d8;
+  --steel:#8fa399;
+  --signal:#f2c230;
+  --on-dark:#e3efe8;
+  --on-dark-2:#b9d0c3;
+  --head:"Barlow Condensed","Bahnschrift","Arial Narrow",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --gutter:clamp(16px,4vw,40px);
+  --max:1180px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font:400 1.0625rem/1.6 var(--body);color:var(--ink);background:var(--paper);overflow-x:hidden}
+img,svg{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.08;margin:0;color:var(--ink);letter-spacing:.005em}
+h1{font-size:clamp(2.6rem,7.4vw,4.9rem);font-weight:700;line-height:1;color:#fff}
+h2{font-size:clamp(2.05rem,4.8vw,3.3rem)}
+h3{font-size:clamp(1.4rem,2.4vw,1.65rem)}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid #2b7fff;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--signal);color:#1a1405;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{width:min(calc(100% - 2 * var(--gutter)),var(--max));margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(245,247,244,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;position:relative}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 1.45rem/1 var(--head);letter-spacing:.01em}
+.brand svg{width:30px;height:30px;flex:none}
+.menu-btn{display:inline-grid;place-items:center;width:46px;height:46px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+.menu-btn svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+.nav-panel{display:none;position:absolute;left:calc(-1 * var(--gutter));right:calc(-1 * var(--gutter));top:100%;background:var(--paper);border-bottom:1px solid var(--line);padding:8px var(--gutter) 18px}
+.nav-panel.open{display:block}
+.nav-panel a{display:block;padding:13px 4px;text-decoration:none;font-weight:500;border-bottom:1px solid var(--line)}
+.nav-panel a.nav-cta{margin-top:14px;border:0;text-align:center;background:var(--spruce);color:#fff;border-radius:10px;padding:13px 18px;font-weight:600}
+@media (min-width:960px){
+  .menu-btn{display:none}
+  .nav-panel{display:flex;align-items:center;gap:26px;position:static;background:none;border:0;padding:0}
+  .nav-panel a{padding:8px 0;border:0;font-size:.97rem}
+  .nav-panel a:hover{color:var(--green)}
+  .nav-panel a.nav-cta{margin:0;padding:10px 18px}
+  .nav-panel a.nav-cta:hover{color:#fff;background:var(--spruce-2)}
+}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:10px;border:2px solid transparent;font:600 1rem/1.2 var(--body);text-decoration:none;text-align:center;transition:background-color .15s,color .15s,border-color .15s}
+.btn-primary{background:var(--signal);color:#1a1405}
+.btn-primary:hover{background:#ffd652}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.btn-outline{border-color:var(--ink);color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:#fff}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* ---------- Sections ---------- */
+.section{padding-block:clamp(56px,8vw,104px)}
+.s-paper{background:var(--paper)}
+.s-white{background:var(--white)}
+.s-mint{background:var(--mint)}
+.s-dark{background:var(--spruce);color:var(--on-dark)}
+.s-dark h2,.s-dark h3{color:#fff}
+[id]{scroll-margin-top:72px}
+.head{max-width:48rem;margin-bottom:clamp(28px,4.5vw,52px)}
+.head p{margin-top:16px;font-size:1.15rem;color:var(--muted)}
+.s-dark .head p{color:var(--on-dark-2)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--spruce);color:var(--on-dark)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:32px 32px;-webkit-mask-image:linear-gradient(to bottom,#000 30%,transparent 96%);mask-image:linear-gradient(to bottom,#000 30%,transparent 96%)}
+.hero .wrap{position:relative}
+.hero-grid{display:grid;gap:40px;align-items:center;padding-block:clamp(44px,8vw,96px)}
+.hero-copy .lede{margin-top:22px;font-size:clamp(1.05rem,1.8vw,1.22rem);color:var(--on-dark);max-width:38rem}
+.hero-copy .btn-row{margin-top:30px}
+@media (min-width:960px){.hero-grid{grid-template-columns:1.1fr .9fr;gap:56px}}
+.sheet{border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.03)}
+.sheet svg{display:block;width:100%;height:auto}
+.sheet text{font:italic 600 14px var(--body)}
+.tblock{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.3);border-top:1px solid rgba(255,255,255,.3);font-size:.92rem}
+.tblock>div{background:var(--spruce);padding:10px 14px;display:flex;align-items:baseline;gap:10px;min-width:0}
+.tblock b{font:italic 600 1rem var(--body);color:var(--signal);min-width:1.1em}
+
+/* ---------- Problem / solution ---------- */
+.split{display:grid;gap:20px}
+@media (min-width:860px){.split{grid-template-columns:1fr 1fr;gap:28px}}
+.panel{padding:clamp(22px,3.5vw,40px);border-radius:14px;min-width:0}
+.panel h3{margin-bottom:14px}
+.panel--problem{background:var(--white);border:1px solid var(--line)}
+.panel--solution{background:var(--spruce);color:var(--on-dark)}
+.panel--solution h3{color:#fff}
+.dots li{position:relative;padding-left:22px;margin-top:8px}
+.dots li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;background:var(--steel)}
+.chain{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chain li{border:1.5px dashed var(--steel);border-radius:6px;padding:6px 12px;font-size:.95rem;color:var(--ink-2)}
+.oneblock{margin:22px 0;padding:14px 16px;border:2px solid var(--signal);border-radius:8px;color:#fff;font-weight:600}
+.panel--solution .quiet{color:var(--on-dark-2)}
+
+/* ---------- Ruled columns ---------- */
+.cols{display:grid;gap:36px}
+@media (min-width:720px){.cols{grid-template-columns:repeat(3,1fr);gap:32px}}
+.rule{border-top:2px solid var(--ink);padding-top:18px}
+.rule h3{margin-bottom:10px}
+.rule p{color:var(--ink-2)}
+
+/* ---------- Four gates ---------- */
+.gates{display:grid;gap:28px}
+.gate{position:relative;display:grid;grid-template-columns:44px 1fr;column-gap:16px;align-content:start}
+.gate-num{grid-row:1 / span 2;width:44px;height:44px;display:grid;place-items:center;background:var(--spruce);color:#fff;border-radius:6px;font:700 1.5rem/1 var(--head)}
+.gate h3{margin-bottom:6px;align-self:center}
+.gate p{color:var(--ink-2)}
+.gate:not(:last-child)::after{content:"";position:absolute;left:21px;top:52px;bottom:-24px;width:2px;background:var(--line)}
+@media (min-width:720px){
+  .gates{grid-template-columns:1fr 1fr;gap:36px 32px}
+  .gate{display:block}
+  .gate-num{margin-bottom:14px}
+  .gate h3{margin-bottom:8px}
+  .gate:not(:last-child)::after{display:none}
+}
+@media (min-width:1000px){
+  .gates{grid-template-columns:repeat(4,1fr);gap:28px}
+  .gate:not(:last-child)::after{display:block;left:56px;right:-28px;top:21px;bottom:auto;width:auto;height:2px}
+}
+
+/* ---------- Cost ---------- */
+.cost{display:grid;gap:32px;align-items:start}
+@media (min-width:900px){.cost{grid-template-columns:.8fr 1.2fr;gap:56px}}
+.fig{padding:clamp(24px,4vw,40px);background:var(--white);border-left:6px solid var(--signal)}
+.fig-num{display:block;white-space:nowrap;font:700 clamp(3.4rem,9vw,6rem)/.9 var(--head);color:var(--spruce)}
+.fig p{margin-top:12px;color:var(--ink-2);font-weight:500}
+.cost h3{margin:28px 0 12px}
+.cost h3:first-child{margin-top:0}
+.checks li{position:relative;padding:8px 0 8px 34px}
+.checks li::before{content:"";position:absolute;left:3px;top:.85em;width:15px;height:8px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
+.result{margin-top:28px;padding:18px 20px;background:var(--white);border:1px solid var(--line);border-radius:10px}
+
+/* ---------- Molding and finishing ---------- */
+.two{display:grid;gap:36px}
+@media (min-width:800px){.two{grid-template-columns:1fr 1fr;gap:56px}}
+.spec h3{padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.spec li{padding:13px 0;border-bottom:1px solid var(--line)}
+.closing{margin-top:clamp(28px,4vw,48px);max-width:46rem;font-size:1.2rem;color:var(--ink-2)}
+
+/* ---------- Lean ---------- */
+.stats{display:grid}
+.stat{padding:26px 0;border-top:1px solid rgba(255,255,255,.28)}
+.stat .num{display:block;font:700 clamp(4rem,9vw,6.5rem)/.9 var(--head);color:var(--signal)}
+.stat h3{margin:10px 0 8px}
+.stat p{color:var(--on-dark-2)}
+@media (min-width:800px){
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stat{border-top:0;padding:6px 32px 6px 0}
+  .stat+.stat{padding-left:32px;border-left:1px solid rgba(255,255,255,.28)}
+}
+.steps{display:flex;margin-top:clamp(32px,5vw,56px);max-width:36rem}
+.steps li{flex:1;padding:14px 8px;text-align:center;font:600 1.35rem/1 var(--head);border:1px solid rgba(255,255,255,.4);color:#fff}
+.steps li+li{margin-left:-1px}
+.steps li:last-child{background:var(--signal);border-color:var(--signal);color:#1a1405}
+
+/* ---------- Audit ---------- */
+.audit{display:grid;gap:32px}
+@media (min-width:800px){.audit{grid-template-columns:1fr 1fr;gap:56px}}
+.audit h3{margin-bottom:12px}
+.cta-band{margin-top:clamp(36px,5vw,60px);padding:clamp(24px,4vw,44px);background:var(--spruce);color:var(--on-dark);border-radius:14px;display:grid;gap:22px;align-items:center}
+.cta-band h3{color:#fff;margin-bottom:8px}
+@media (min-width:900px){.cta-band{grid-template-columns:1.2fr .8fr;gap:40px}.cta-band .btn-row{justify-content:flex-end}}
+
+/* ---------- Consulting ---------- */
+.offers{display:grid;gap:36px 32px}
+@media (min-width:640px){.offers{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.offers{grid-template-columns:repeat(3,1fr)}}
+.offer{border-top:2px solid var(--ink);padding-top:18px}
+.offer h3{margin:12px 0 8px}
+.offer p{color:var(--ink-2)}
+.ico{display:block;width:30px;height:30px;fill:none;stroke:var(--green);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- Contact ---------- */
+.contact-grid{display:grid;gap:1px;background:var(--ink);border:1px solid var(--ink);max-width:880px}
+.contact-grid>div{background:var(--white);padding:20px 22px;min-width:0}
+.contact-grid .lbl{display:block;font-size:.92rem;color:var(--muted);margin-bottom:4px}
+.contact-grid .val{font:600 clamp(1.5rem,4vw,2.1rem)/1.15 var(--head);overflow-wrap:anywhere}
+.contact-grid a{text-decoration:none;color:var(--ink)}
+.contact-grid a:hover{color:var(--green);text-decoration:underline}
+@media (min-width:700px){
+  .contact-grid{grid-template-columns:1fr 1fr}
+  .contact-grid .wide{grid-column:1 / -1}
+}
+.contact-actions{margin-top:28px}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#092a20;color:var(--on-dark-2);padding-block:28px;font-size:.95rem}
+.foot{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+.site-footer a{color:#fff}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important;animation:none !important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14l-3-3"/><path d="M20 16H6l3 3"/></symbol>
+  <symbol id="i-mold" viewBox="0 0 24 24"><path d="M3 4h18v7h-6l-1-3h-4l-1 3H3z"/><path d="M3 11h18v9H3z"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h8M18 6h2M4 12h2M12 12h8M4 18h10M20 18h0"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4"/><path d="M12 11v10"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M3 7l6 6 4-4 8 8"/><path d="M15 17h6v-6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14c3 0 5 1.8 5 5"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Greenleaf Mechatronic, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0d3b2d"/><path d="M8 24C8 14 14 8 24 8c0 9-6 16-16 16z" fill="#f2c230"/><path d="M8 24l9-9" stroke="#0d3b2d" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Greenleaf Mechatronic
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span class="sr">Open menu</span>
+    </button>
+    <nav class="nav-panel" id="site-nav" aria-label="Main">
+      <a href="#why">Why Greenleaf</a>
+      <a href="#gates">Quality gates</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#lean">Lean audit</a>
+      <a href="#consulting">Consulting</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Your global turnkey solution and virtual factory partner</h1>
+      <p class="lede">High-end engineering contract manufacturing led by a Localization Project Leader with 23+ years of experience. Precision tooling, 2K/IML moldings, complex surface finishes, alternative raw material qualifications, and line-ready sub-assemblies, with global cost efficiencies and local engineering accountability.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#audit">Book a factory lean audit</a>
+        <a class="btn btn-ghost" href="greenleaf-presentation.pdf" download>Download the presentation (PDF)</a>
+      </div>
+    </div>
+
+    <figure class="sheet" style="margin:0">
+      <svg viewBox="0 0 360 300" role="img" aria-labelledby="mold-title mold-desc">
+        <title id="mold-title">Mold cross-section</title>
+        <desc id="mold-desc">Cross-section of an injection mold with the molded part in yellow. Marked: t for wall thickness, alpha for draft angle, P for the parting line and G for the gate.</desc>
+        <defs>
+          <marker id="arr" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#cfe6d9"/></marker>
+        </defs>
+        <rect x="20" y="130" width="320" height="140" fill="#12503c"/>
+        <path d="M20 20H340V130H260L248 92H112L100 130H20Z" fill="#12503c"/>
+        <path d="M100 130L112 92H248L260 130Z" fill="#f2c230"/>
+        <path d="M118 130L125 108H235L242 130Z" fill="#12503c"/>
+        <g fill="none" stroke="#cfe6d9" stroke-width="1.5" stroke-linejoin="round">
+          <path d="M20 20H340V130H260L248 92H112L100 130H20Z"/>
+          <path d="M100 130H20V270H340V130H260"/>
+          <path d="M118 130L125 108H235L242 130"/>
+        </g>
+        <g fill="none" stroke="#cfe6d9" stroke-width="1.2" stroke-dasharray="3 3" opacity=".8">
+          <circle cx="50" cy="60" r="8"/><circle cx="50" cy="100" r="8"/>
+          <circle cx="50" cy="180" r="8"/><circle cx="50" cy="235" r="8"/><circle cx="320" cy="235" r="8"/>
+          <circle cx="140" cy="200" r="7"/><circle cx="180" cy="200" r="7"/><circle cx="220" cy="200" r="7"/>
+        </g>
+        <path d="M172 20L188 20L184 92L176 92Z" fill="#f2c230"/>
+        <line x1="4" y1="130" x2="342" y2="130" stroke="#f2c230" stroke-width="1.4" stroke-dasharray="10 4 2 4"/>
+        <g fill="none" stroke="#cfe6d9" stroke-width="1" marker-end="url(#arr)">
+          <path d="M235 108H306" marker-end="none"/>
+          <path d="M248 92H306" marker-end="none"/>
+          <path d="M300 74V92"/>
+          <path d="M300 126V108"/>
+        </g>
+        <path d="M100 130V84" fill="none" stroke="#cfe6d9" stroke-width="1" stroke-dasharray="3 3"/>
+        <path d="M100 108A22 22 0 0 1 106.6 109.1" fill="none" stroke="#f2c230" stroke-width="1.5"/>
+        <g fill="#f2c230" text-anchor="middle">
+          <text x="316" y="105" text-anchor="start">t</text>
+          <text x="90" y="112" text-anchor="end">α</text>
+          <text x="351" y="135">P</text>
+          <text x="180" y="13">G</text>
+        </g>
+      </svg>
+      <div class="tblock">
+        <div><b>t</b> Wall thickness</div>
+        <div><b>α</b> Draft angle</div>
+        <div><b>P</b> Parting line</div>
+        <div><b>G</b> Gate</div>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= PROBLEM / SOLUTION ================= -->
+<section class="section s-paper" id="problem">
+  <div class="wrap">
+    <div class="head">
+      <h2>Fragmented sourcing slows every launch</h2>
+    </div>
+    <div class="split">
+      <div class="panel panel--problem">
+        <h3>The problem</h3>
+        <p>Managing disjointed supply chains across international tool rooms, domestic molding shops, separate finishing vendors, and assembly units causes:</p>
+        <ul class="dots" style="margin-top:8px">
+          <li>Massive product launch delays</li>
+          <li>High rejection rates</li>
+          <li>Inventory bloating and cost overruns</li>
+        </ul>
+        <ol class="chain" aria-label="A typical fragmented supply chain">
+          <li>International tool room</li>
+          <li>Domestic molding shop</li>
+          <li>Finishing vendor</li>
+          <li>Assembly unit</li>
+        </ol>
+      </div>
+      <div class="panel panel--solution">
+        <h3>The Greenleaf solution</h3>
+        <p>Greenleaf Mechatronic eliminates fragmentation entirely. One unified partner handles tool design through delivery under a single local Purchase Order.</p>
+        <div class="oneblock">Tool design to delivery, one local Purchase Order</div>
+        <p class="quiet">No finger-pointing between vendors. No coordination overhead. No surprises at launch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY ================= -->
+<section class="section s-white" id="why">
+  <div class="wrap">
+    <div class="head">
+      <h2>Why Tier-1 and Tier-2 OEMs partner with us</h2>
+    </div>
+    <div class="cols">
+      <div class="rule">
+        <h3>23+ years of industrial localization leadership</h3>
+        <p>Led RFQ-to-serial localization and transfer programs for global OEMs through 17 years of experience in multinational (MNC) manufacturing environments.</p>
+      </div>
+      <div class="rule">
+        <h3>Distributed advanced assets</h3>
+        <p>Seamlessly leveraging vetted manufacturing assets across South India and international sourcing corridors in China, Malaysia, Vietnam, and Indonesia.</p>
+      </div>
+      <div class="rule">
+        <h3>Structured quality and single-point accountability</h3>
+        <p>Governs DFMEA, PPAP, and DV/PV validation, and handles tool cutting, material verification, processing, decoration, assembly, and logistics under one partner.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TECHNICAL LEADERSHIP ================= -->
+<section class="section s-paper" id="leadership">
+  <div class="wrap">
+    <div class="head">
+      <h2>Technical leadership built on 23+ years of execution</h2>
+    </div>
+    <div class="cols">
+      <div class="rule">
+        <h3>Mold and tool design</h3>
+        <p>Engineered complex molds for thermoplastic injection, thermoset compression, Bakelite, PF, UF, and SMC/DMC tooling, using Creo, AutoCAD, and Moldflow analysis.</p>
+      </div>
+      <div class="rule">
+        <h3>Defect root-cause and tool proving</h3>
+        <p>Led tool proving, trials, and process parameter definition. Systematically eliminated flash, short-shots, and warpage in prototype and pilot phases.</p>
+      </div>
+      <div class="rule">
+        <h3>Critical localization technology transfer</h3>
+        <p>Brings advanced tooling and molding technology to India on demand from Europe and China, including IML and 2K molding capability transferred from China, establishing world-class local capability.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOUR GATES ================= -->
+<section class="section s-white" id="gates">
+  <div class="wrap">
+    <div class="head">
+      <h2>Four-gate engineering review</h2>
+      <p>Every project passes through four mandatory quality checkpoints, eliminating rejection risk before mass production begins.</p>
+    </div>
+    <ol class="gates">
+      <li class="gate">
+        <span class="gate-num" aria-hidden="true">1</span>
+        <h3><span class="sr">Gate 1: </span>DFM audit</h3>
+        <p>Wall thickness, draft angles, parting lines, and GD&amp;T calibration: deterministic design for manufacturing.</p>
+      </li>
+      <li class="gate">
+        <span class="gate-num" aria-hidden="true">2</span>
+        <h3><span class="sr">Gate 2: </span>Moldflow analysis</h3>
+        <p>High-fidelity gating optimization, thermal management, and fiber orientation prediction.</p>
+      </li>
+      <li class="gate">
+        <span class="gate-num" aria-hidden="true">3</span>
+        <h3><span class="sr">Gate 3: </span>Tool design review</h3>
+        <p>Mechanism clearances, tool steel certifications, and cooling circuit protocols verified in 3D.</p>
+      </li>
+      <li class="gate">
+        <span class="gate-num" aria-hidden="true">4</span>
+        <h3><span class="sr">Gate 4: </span>PPAP Level 3</h3>
+        <p>Trial analysis, DV/PV testing, and PPAP certification with dimensional validation before mass-production sign-off.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= COST OPTIMIZATION ================= -->
+<section class="section s-mint" id="cost">
+  <div class="wrap">
+    <div class="head">
+      <h2>Lower per-piece cost through alternative materials</h2>
+    </div>
+    <div class="cost">
+      <div class="fig">
+        <span class="fig-num">15–30%</span>
+        <p>lower per-piece overhead, systematically</p>
+      </div>
+      <div>
+        <h3>The opportunity</h3>
+        <p>We identify and qualify cost-effective alternative raw materials for both existing production lines and new product development.</p>
+        <h3>Our qualification protocol</h3>
+        <ul class="checks">
+          <li>Rheological mapping</li>
+          <li>Moldflow re-simulation</li>
+          <li>On-site production trials</li>
+          <li>Laboratory testing and PPAP re-certification</li>
+        </ul>
+        <p class="result"><strong>The result:</strong> transition away from high-risk, long-lead-time single-source imports toward resilient, multi-source local and streamlined global supply networks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MOLDING AND FINISHING ================= -->
+<section class="section s-paper" id="capabilities">
+  <div class="wrap">
+    <div class="head">
+      <h2>Advanced molding and surface finishing</h2>
+    </div>
+    <div class="two">
+      <div class="spec">
+        <h3>Molding capabilities</h3>
+        <ul>
+          <li>2K / multi-component molding</li>
+          <li>In-mold labeling (IML) with robotics</li>
+          <li>Thermoset specialization</li>
+          <li>High-performance thermoplastics</li>
+        </ul>
+      </div>
+      <div class="spec">
+        <h3>Surface finishing capabilities</h3>
+        <ul>
+          <li>Screen printing and pad printing</li>
+          <li>Nickel plating and industrial painting</li>
+          <li>Powder coating</li>
+          <li>Ultrasonic and hot-plate welding</li>
+          <li>Deflashing and CNC post-machining</li>
+        </ul>
+      </div>
+    </div>
+    <p class="closing">Every capability delivers pristine aesthetics, corrosion resistance, and structural integrity, eliminating downstream rework from your production floor.</p>
+  </div>
+</section>
+
+<!-- ================= SUB-ASSEMBLIES ================= -->
+<section class="section s-white" id="assembly">
+  <div class="wrap">
+    <div class="head">
+      <h2>Fully integrated, line-ready sub-assemblies</h2>
+    </div>
+    <div class="cols">
+      <div class="rule">
+        <h3>Multi-material integration</h3>
+        <p>Hardware inserts, overmolding, and electromechanical assembly, all consolidated under one domestic PO.</p>
+      </div>
+      <div class="rule">
+        <h3>100% functional verification</h3>
+        <p>Permanent structural welding, advanced surface finishing, and rigorous functional test verification before dispatch.</p>
+      </div>
+      <div class="rule">
+        <h3>JIT floor-ready delivery</h3>
+        <p>Vacuum-sealed, kitted sub-assemblies mapped directly to your conveyor line configurations for zero-touch receiving.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LEAN ================= -->
+<section class="section s-dark" id="lean">
+  <div class="wrap">
+    <div class="head">
+      <h2>Lean manufacturing and factory optimization</h2>
+    </div>
+    <ul class="stats">
+      <li class="stat">
+        <span class="num">70%</span>
+        <h3>Setup time reduction</h3>
+        <p>SMED implementation slashes mold setup times, maximizing cavity utilization and eliminating micro-stoppages.</p>
+      </li>
+      <li class="stat">
+        <span class="num">80%</span>
+        <h3>Lead time compression</h3>
+        <p>Value Stream Mapping with on-site Gemba walks and future-state design liberates trapped working capital.</p>
+      </li>
+      <li class="stat">
+        <span class="num">5</span>
+        <h3>Day audit cycle</h3>
+        <p>A comprehensive floor audit delivering a detailed diagnostic report with ROI-driven proposals and 6–12 week post-implementation verification.</p>
+      </li>
+    </ul>
+    <ol class="steps" aria-label="Lean audit process">
+      <li>Audit</li>
+      <li>Design</li>
+      <li>Verify</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= AUDIT ================= -->
+<section class="section s-paper" id="audit">
+  <div class="wrap">
+    <div class="head">
+      <h2>Schedule your factory lean audit</h2>
+    </div>
+    <div class="audit">
+      <div>
+        <h3>What the audit covers</h3>
+        <ul class="checks">
+          <li>Process parameter analysis</li>
+          <li>Tool condition assessment</li>
+          <li>Utility loss identification</li>
+          <li>Lean flow mapping</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What you receive</h3>
+        <p>A detailed technical and financial action report mapping bottlenecks, rejection root causes, and engineering proposals with clear payback metrics, delivered within 3 to 5 days on-site.</p>
+      </div>
+    </div>
+    <div class="cta-band">
+      <div>
+        <h3>Your next step</h3>
+        <p>Schedule your confidential factory audit and discover how much working capital and cycle time you can unlock, at zero obligation.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="mailto:greenleaf-mech@outlook.com?subject=Factory%20lean%20audit%20enquiry">Email to book your audit</a>
+        <a class="btn btn-ghost" href="tel:+919538034488">Call 9538034488</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONSULTING ================= -->
+<section class="section s-white" id="consulting">
+  <div class="wrap">
+    <div class="head">
+      <h2>Engineering and localization consulting</h2>
+      <p>Freelance engineering and localization expertise for tooling, molding, and industrial transfer, backed by 23+ years of hands-on execution.</p>
+    </div>
+    <ul class="offers">
+      <li class="offer">
+        <svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg>
+        <h3>Localization and industrial transfer</h3>
+        <p>End-to-end transfer and localization of parts and product lines from RFQ through serial production, drawing on 17 years of experience in multinational (MNC) manufacturing environments.</p>
+      </li>
+      <li class="offer">
+        <svg class="ico" aria-hidden="true"><use href="#i-mold"/></svg>
+        <h3>Mold and tool design</h3>
+        <p>Complex mold design for thermoplastic injection, thermoset compression, Bakelite, PF, UF, and SMC/DMC tooling, using Creo, AutoCAD, and Moldflow analysis.</p>
+      </li>
+      <li class="offer">
+        <svg class="ico" aria-hidden="true"><use href="#i-sliders"/></svg>
+        <h3>Tool proving and process industrialization</h3>
+        <p>Tool trials, process parameter definition, and defect root-cause analysis to eliminate flash, short-shots, and warpage. PPAP, DFMEA, and DV/PV validation support.</p>
+      </li>
+      <li class="offer">
+        <svg class="ico" aria-hidden="true"><use href="#i-box"/></svg>
+        <h3>Low-volume custom molding and mold development</h3>
+        <p>Cost-effective low-volume custom molding runs and rapid mold development for prototypes, pilot builds, and small-batch production, reducing upfront tooling investment.</p>
+      </li>
+      <li class="offer">
+        <svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>
+        <h3>Low-cost manufacturing solutions</h3>
+        <p>Low-cost molding and sourcing solutions that lower per-piece overhead while maintaining quality through alternative material qualification and lean process optimization.</p>
+      </li>
+      <li class="offer">
+        <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+        <h3>Technical audit for molding and tooling</h3>
+        <p>On-site technical audits of molding processes and tool condition, identifying process gaps, tool wear, and quality risks with a prioritized corrective action report.</p>
+      </li>
+      <li class="offer">
+        <svg class="ico" aria-hidden="true"><use href="#i-users"/></svg>
+        <h3>Technical training for molding and mold manufacturing</h3>
+        <p>Hands-on technical training for molding and mold manufacturing teams covering process parameter setting, tool maintenance, troubleshooting defects, and DFM principles.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section s-mint" id="contact">
+  <div class="wrap">
+    <div class="head">
+      <h2>One conversation. One audit. Measurable results.</h2>
+      <p>Contact Greenleaf Mechatronic to book your factory lean audit.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="wide"><span class="lbl">Company</span><span class="val">Greenleaf Mechatronic</span></div>
+      <div><span class="lbl">Phone</span><span class="val"><a href="tel:+919538034488">9538034488</a></span></div>
+      <div><span class="lbl">Email</span><span class="val"><a href="mailto:greenleaf-mech@outlook.com">greenleaf-mech@outlook.com</a></span></div>
+    </div>
+    <div class="btn-row contact-actions">
+      <a class="btn btn-primary" href="mailto:greenleaf-mech@outlook.com?subject=Factory%20lean%20audit%20enquiry">Email us</a>
+      <a class="btn btn-outline" href="greenleaf-presentation.pdf" download>Download the presentation (PDF)</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <span>© <span id="year">2026</span> Greenleaf Mechatronic</span>
+    <a href="greenleaf-presentation.pdf" download>Download the presentation (PDF)</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.querySelector('.menu-btn');
+  var nav = document.getElementById('site-nav');
+  if (btn && nav) {
+    var label = btn.querySelector('.sr');
+    var setOpen = function (open) {
+      nav.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (label) label.textContent = open ? 'Close menu' : 'Open menu';
+    };
+    btn.addEventListener('click', function () { setOpen(!nav.classList.contains('open')); });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+  }
+  var y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
